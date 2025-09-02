@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Please give me last call date ?",
+    "answer": "The last call date from the call summary data is **August 28, 2025**. If you have any more questions or need further information, feel free to ask!"
+  },
+  {
+    "query": "What is most recent call data ?",
+    "answer": "The most recent call data is as follows:\n\n**Call Date:** August 28, 2025  \n**Speaker:** Shaun Kennedy_134  \n**Transcript:** \"This call is being recorded.\"\n\nIf you need further details or have more questions, feel free to ask!"
+  },
+  {
+    "query": "Whois mentioned in the beginning of the call ?",
+    "answer": "The beginning of the most recent call is as follows:\n\n**Call Date: August 28, 2025**  \n- **Speaker:** Shaun Kennedy_134  \n- **Transcript:** \"This call is being recorded.\"\n\nIf you have any further questions or need additional information, feel free to ask!"
+  },
+  {
+    "query": "What issue did they need to follow up on regarding B&H?",
+    "answer": "The issues that required follow-up regarding B&H as discussed in the retrieved transcripts are as follows:\n\n1. **Shipping Policy on Turn Kits**: There was a significant concern regarding a shift in policy that halted the shipping of turn kits to B&H. Participants discussed the need for a clear and official communication detailing this change, as it had not been formally documented or communicated to B&H.\n\n2. **Returns and Damaged Items**: The issue concerning returns of damaged items was also highlighted. Specifically, there were mentions of defective products, and it was noted that the large volume of returns from B&H had created complications in their relationship. There was a need to address these returns and possibly renegotiate terms to improve sales.\n\n3. **Request for Documentation**: Throughout the discussions, there was a consistent emphasis on the necessity of having policies documented in writing. Without clear written policies, participants felt that they could not effectively manage communications with B&H regarding shipping practices and returns.\n\n4. **Order Communication**: Participants emphasized the importance of timely and official communications regarding customer orders. The discussion about the need to confer with B&H on orders and the importance of sharing policies pointed to potential gaps in communication that needed attention.\n\n5. **Back Order Clarifications**: There were concerns raised about managing back orders with B&H and confirming the status of these orders. Ensuring clear explanations and official communications regarding these back orders was noted as essential to maintaining good relations.\n\nThese discussions indicate that ongoing issues related to shipping policies, returns, and communication practices with B&H require careful management and follow-up to improve the business relationship."
+  },
+  {
+    "query": "hy",
+    "answer": "Hello! How can I assist you today? If you have any questions or need information, feel free to ask!"
+  }
+]

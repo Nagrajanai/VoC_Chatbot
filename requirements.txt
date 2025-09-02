@@ -1,0 +1,9 @@
+Fastapi
+uvicorn
+python-dotenv
+pydrive2
+openai
+pinecone
+pydub
+mutagen
+jinja2
